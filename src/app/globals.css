@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F8F2E8;
+  --bg-alt: #F5EDE0;
+  --card: #FFFFFF;
+  --deep-text: #2E2419;
+  --body-text: #5C4D3D;
+  --subtle-text: #948575;
+  --gold: #C29447;
+  --light-gold: #E6CC8C;
+  --mystic-brown: #946638;
+  --soft-brown: #B88F61;
+  --lavender: #EBDEC7;
+  --accent: #CC8C33;
+  --success: #59AD7A;
+  --warning: #E68C33;
+  --yin-color: #6B859E;
+  --yang-color: #C76147;
+  --border: #E6DDD0;
+}
+
+body {
+  background: linear-gradient(180deg, #F8F2E8, #F5EDE0, #F8F0E6);
+  color: var(--deep-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  min-height: 100vh;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--lavender); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--subtle-text); }
